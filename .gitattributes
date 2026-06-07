@@ -1,0 +1,5 @@
+# Normalize text to LF in the repository; let Git detect binaries.
+* text=auto eol=lf
+*.blp binary
+*.tga binary
+*.png binary
